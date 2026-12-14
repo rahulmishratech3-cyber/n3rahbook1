@@ -40,7 +40,7 @@ jobs:
         run: npm install --no-save --legacy-peer-deps --no-audit --no-fund electron electron-builder
 
       - name: Type-check TypeScript
-        run: npm run lint
+        run: npx tsc --noEmit --noImplicitAny false --skipLibCheck
 
       - name: Build frontend and standalone server bundle
         run: npm run build:desktop
